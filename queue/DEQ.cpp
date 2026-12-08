@@ -69,8 +69,8 @@
 //         }
 //         cout<<"element"<<arr[front]<<endl;
 //         if(front == rear){
-//             front = 0;
-//             rear = 0;
+//             front = -1;
+//             rear = -1;
 //         }
 //         else if(front == capacity -1 ){
 //             front = 0;
